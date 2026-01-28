@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_geometric"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/gus"
+        android:src="@drawable/ic_gus"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hi there!"
+            android:textSize="30sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/text"
+            app:layout_constraintTop_toBottomOf="@id/gus"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="24dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I’m Gus, your calculator."
+        android:textSize="30sp"
+        android:fontFamily="sans-serif-black"
+        android:textColor="@color/text"
+        app:layout_constraintTop_toBottomOf="@id/gus"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="56dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I’m here to help you calculate your GPA."
+        android:textSize="30sp"
+        android:fontFamily="sans-serif-black"
+        android:textColor="@color/text"
+        app:layout_constraintTop_toBottomOf="@id/gus"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="88dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let’s get started!"
+        android:textSize="30sp"
+        android:fontFamily="sans-serif-black"
+        android:textColor="@color/text"
+        app:layout_constraintTop_toBottomOf="@id/gus"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="120dp"/>
+
+    <Button
+        android:id="@+id/startBtn"
+        android:text="Start"
+
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:backgroundTint="@color/purple"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        app:cornerRadius="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
